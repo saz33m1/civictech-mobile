@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">CivicTechToday</string>
+    <string name="app_tagline">Your civic tech audio briefing</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_queue">Queue</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_weekly_briefing">This Week\'s Briefing</string>
+    <string name="home_latest_episodes">Latest Episodes</string>
+    <string name="home_latest_articles">Latest Articles</string>
+    <string name="home_latest_videos">Latest Videos</string>
+    <string name="home_play_all">Play All</string>
+    <string name="home_empty_state">No content yet. Check back soon!</string>
+
+    <!-- Player -->
+    <string name="player_now_playing">Now Playing</string>
+    <string name="player_up_next">Up Next</string>
+    <string name="player_speed">Speed</string>
+    <string name="player_sleep_timer">Sleep Timer</string>
+
+    <!-- Content Types -->
+    <string name="content_type_podcast">Podcast</string>
+    <string name="content_type_article">Article</string>
+    <string name="content_type_video">Video</string>
+    <string name="content_type_briefing">Briefing</string>
+
+    <!-- Browse -->
+    <string name="browse_all_sources">All Sources</string>
+    <string name="browse_by_topic">By Topic</string>
+    <string name="browse_podcasts">Podcasts</string>
+    <string name="browse_articles">Articles</string>
+    <string name="browse_videos">Videos</string>
+
+    <!-- Video Player -->
+    <string name="video_open_youtube">Open in YouTube</string>
+    <string name="video_now_playing">Now Playing</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_playback">Playback</string>
+    <string name="settings_playback_speed">Playback Speed</string>
+    <string name="settings_auto_download">Auto-download over Wi-Fi</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_new_content">New content alerts</string>
+    <string name="settings_about">About CivicTechToday</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <!-- Errors -->
+    <string name="error_network">Unable to connect. Check your internet connection.</string>
+    <string name="error_playback">Playback error. Trying next item…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>

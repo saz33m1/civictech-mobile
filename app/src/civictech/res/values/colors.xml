@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USWDS (U.S. Web Design System) Palette for CivicTech -->
+    
+    <!-- Primary (Blue 60v) -->
+    <color name="brand_primary">#005ea2</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <!-- Primary Container (Blue 5v) -->
+    <color name="brand_primary_container">#eff6fb</color>
+    <color name="brand_on_primary_container">#1a4480</color>
+    
+    <!-- Secondary (Red 60v) -->
+    <color name="brand_secondary">#d83933</color>
+    <color name="brand_on_secondary">#FFFFFF</color>
+    <!-- Secondary Container (Red 5v) -->
+    <color name="brand_secondary_container">#f9eaea</color>
+    <color name="brand_on_secondary_container">#8b0a03</color>
+    
+    <!-- Tertiary/Ink (Gray 90) -->
+    <color name="brand_tertiary">#1b1b1b</color>
+    <color name="brand_on_tertiary">#FFFFFF</color>
+</resources>

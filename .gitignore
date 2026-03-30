@@ -1,0 +1,44 @@
+# Android
+*.iml
+.gradle/
+/local.properties
+.idea/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Kotlin/Java
+*.class
+*.jar
+*.war
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+backend/venv/
+backend/*.db
+.env
+
+# Kotlin compiler errors
+.kotlin/
+
+# Backup files
+*.backup
+
+# Claude local settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+*.swp
+*.swo
+*~
